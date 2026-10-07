@@ -69,6 +69,7 @@ Currently, I specialize in full-stack development, managing the entire lifecycle
 - **B.Eng. in Software Development and Management Engineering** — Universidad Tecnológica de Querétaro (UTEQ)
 - **TechnoReady In-México Bootcamp** — Bécalos (Monterrey)
 - **Google Cloud Cybersecurity Certificate** — Google Cloud
+- **Google Cloud Data Analytics Certificate** — Google Cloud
 - **Google Cloud Computing Foundations Certificate** — Google Cloud
   - *Core Competencies & Skill Badges:*
     - Build a Secure Google Cloud Network
