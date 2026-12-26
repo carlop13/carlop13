@@ -1,7 +1,7 @@
 # Hello! 👋 I'm Carlos Guadalupe López Trejo
 
 <p align="center">
-  <b>Software Engineer • Backend & Mobile Developer</b><br>
+  <b>Software Engineer • Full-Stack Developer</b><br>
   📍 Querétaro, México 🇲🇽
 </p>
 
